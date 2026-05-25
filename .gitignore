@@ -1,0 +1,46 @@
+## Ignore Visual Studio temporary files, build results, and user settings
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPS/
+[Rr]elease/
+[Rr]eleasePS/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Ob]j/
+[Log]s/
+[Tt]est[Rr]esults/
+
+# Ocelot / ASP.NET cache & temp files
+.vs/
+.idea/
+*.user
+*.suo
+*.vshost.exe
+*.vshost.exe.config
+*.vshost.exe.manifest
+*.xml
+*.log
+*.apibuild
+
+# Docker files
+.dockerignore
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
